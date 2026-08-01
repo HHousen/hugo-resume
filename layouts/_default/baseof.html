@@ -31,9 +31,8 @@
     {{ end }}
   </div>
   <footer class="footer">
-    <div class="d-md-flex justify-content-between text-center">
-      <div>{{ with $.GitInfo }}{{ with $.Site.Params.gitCommitPrefix }}Page content generated from commit: <a href="{{ . }}/commit/{{ $.GitInfo.AbbreviatedHash }}" title="log: {{ $.GitInfo.Subject }}">{{ $.GitInfo.AbbreviatedHash }}</a>{{ end }}{{ end }}</div>
-      <div>&copy; <script>document.write(new Date().getFullYear());</script>, Designed and Coded by {{ .Site.Params.firstName }} {{ .Site.Params.lastName }}</div>
+    <div class="text-center">
+      <div>&copy; <script>document.write(new Date().getFullYear());</script> {{ .Site.Params.firstName }} {{ .Site.Params.lastName }}</div>
     </div>
   </footer>
   {{ partial "js.html" . }}
